@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Noli Me Tangere",
+    "price": 350,
+    "discount": 10,
+    "category": "Filipino Classic",
+    "description": "Jose Rizal's novel exposing Spanish colonial injustice.",
+    "seller": "Jec Lique",
+    "ratingsAverage": 4.9,
+    "stock": 50
+  },
+  {
+    "name": "El Filibusterismo",
+    "price": 350,
+    "discount": 10,
+    "category": "Filipino Classic",
+    "description": "Sequel to Noli Me Tangere, depicting the rise of revolution.",
+    "seller": "Pat Borje",
+    "ratingsAverage": 4.8,
+    "stock": 45
+  },
+  {
+    "name": "Florante at Laura",
+    "price": 280,
+    "discount": 5,
+    "category": "Filipino Poetry",
+    "description": "Francisco Balagtas' epic poem written in Tagalog.",
+    "seller": "Lemuel Nario",
+    "ratingsAverage": 4.7,
+    "stock": 30
+  },
+  {
+    "name": "Dekada 70",
+    "price": 310,
+    "discount": 0,
+    "category": "Filipino Novel",
+    "description": "Lualhati Bautista's story set during Marcos martial law era.",
+    "seller": "Jay Oconer",
+    "ratingsAverage": 4.6,
+    "stock": 25
+  },
+  {
+    "name": "Ibong Adarna",
+    "price": 299,
+    "discount": 0,
+    "category": "Filipino Classic",
+    "description": "Famous epic poem about a magical healing bird of folklore.",
+    "seller": "Francis Daniel Macapagal",
+    "ratingsAverage": 4.5,
+    "stock": 40
+  },
+  {
+    "name": "Think Like a Freak",
+    "price": 999,
+    "discount": 20,
+    "category": "Filipino Business Book",
+    "description": "Rethinking conventional wisdom to solve problems differently.",
+    "seller": "Conrad Menor",
+    "ratingsAverage": 4.3,
+    "stock": 15
+  },
+  {
+    "name": "Ang Huling El Bimbo",
+    "price": 420,
+    "discount": 0,
+    "category": "Filipino Novel",
+    "description": "A coming-of-age story about friendship, love, and loss in the Philippines.",
+    "seller": "Maria Santos",
+    "ratingsAverage": 4.7,
+    "stock": 20
+  },
+  {
+    "name": "A Brief History of Time",
+    "price": 850,
+    "discount": 15,
+    "category": "Science & Technology",
+    "description": "Stephen Hawking's landmark exploration of the universe and its origins.",
+    "seller": "Ramon Cruz",
+    "ratingsAverage": 4.9,
+    "stock": 18
+  },
+  {
+    "name": "Atomic Habits",
+    "price": 750,
+    "discount": 10,
+    "category": "Self-Help",
+    "description": "James Clear's guide to building good habits and breaking bad ones.",
+    "seller": "Ana Reyes",
+    "ratingsAverage": 4.8,
+    "stock": 60
+  },
+  {
+    "name": "Harry Potter at ang Pilosoper na Bato",
+    "price": 599,
+    "discount": 5,
+    "category": "Fantasy",
+    "description": "Filipino translated edition of the first Harry Potter book.",
+    "seller": "Lemuel Nario",
+    "ratingsAverage": 4.9,
+    "stock": 35
+  },
+  {
+    "name": "Mga Kuwento ni Lola Basyang",
+    "price": 199,
+    "discount": 0,
+    "category": "Children's Book",
+    "description": "Classic Filipino children's stories by Severino Reyes, beloved across generations.",
+    "seller": "Jec Lique",
+    "ratingsAverage": 4.6,
+    "stock": 55
+  },
+  {
+    "name": "Philippine History for High School",
+    "price": 245,
+    "discount": 0,
+    "category": "History",
+    "description": "A comprehensive textbook covering Philippine history from pre-colonial times to the present.",
+    "seller": "Jay Oconer",
+    "ratingsAverage": 4.2,
+    "stock": 70
+  }
+]
